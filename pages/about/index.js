@@ -56,28 +56,28 @@ const aboutData = [
     info: [
       {
         title: "Python for Beginner - CSE Department, University of Moratuwa",
-        stage: "2022",
+        stage: "",
       },
       {
         title:
           "Web Design for Beginner - CSE Department, University of Moratuwa",
-        stage: "2022",
+        stage: "",
       },
       {
         title: "Intro Cybersecurity - Cisco",
-        stage: "2021",
+        stage: "",
       },
       {
         title: "React Basic - HackerRank",
-        stage: "2021",
+        stage: "",
       },
       {
         title: "SQL Basic - HackerRank",
-        stage: "2021",
+        stage: "",
       },
       {
         title: "Scrum Foundation Professional Certificate - SFPC",
-        stage: "2021",
+        stage: "",
       },
     ],
   },
@@ -85,7 +85,7 @@ const aboutData = [
     title: "experience",
     info: [
       {
-        title: "Frontend Engineer - Elegant Media Sri Lanka",
+        title: "SASE (Frontend) - Elegant Media Sri Lanka",
         stage: "2024 June - Recent",
       },
       {
@@ -106,7 +106,7 @@ const aboutData = [
     title: "credentials",
     info: [
       {
-        title: "Undergraduate- Institute Of Technology, University of Moratuwa",
+        title: "NDT in IT- Institute Of Technology, University of Moratuwa",
         stage: "2019 - 2023",
       },
       {
@@ -161,7 +161,11 @@ const About = () => {
             exit="hidden"
             className="max-w-[500px] mx-auto xl:mx-0 mb-6 xl:mb-12 px-2 xl:px-0"
           >
-            As a software engineer, I have worked for three agencies and collaborated on digital products for business and consumer use. I have contributed to the development and maintenance of over 15 real-world projects for clients in Sri Lanka, Australia, and New Zealand.
+            Software Engineer with 3+ years of experience building scalable web
+            applications using React, Vue.js, Next.js, Laravel, and modern
+            frontend technologies. Experienced in delivering enterprise and
+            government solutions, optimizing performance, mentoring junior
+            developers, and collaborating in Agile teams.
           </motion.p>
           {/* counters */}
           <motion.div
@@ -175,7 +179,7 @@ const About = () => {
               {/* experience */}
               <div className="relative flex-0 after:w-[1px] after:h-full after:bg-white/10 after:absolute after:top-0 after:right-0">
                 <div className="text-2xl xl:text-4xl font-extrabold text-accent mb-2">
-                  <CountUp start={0} end={2} duration={5} /> +
+                  <CountUp start={0} end={3} duration={5} /> +
                 </div>
                 <div className="text-xs uppercase tracking-[1px] leading-[1.4] max-w-[100px]">
                   Years of Experience
@@ -184,7 +188,7 @@ const About = () => {
               {/* project */}
               <div className="relative flex-0 after:w-[1px] after:h-full after:bg-white/10 after:absolute after:top-0 after:right-0">
                 <div className="text-2xl xl:text-4xl font-extrabold text-accent mb-2">
-                  <CountUp start={0} end={15} duration={10} /> +
+                  <CountUp start={0} end={20} duration={10} /> +
                 </div>
                 <div className="text-xs uppercase tracking-[1px] leading-[1.4] max-w-[140px]">
                   Real Wrold Project Conribution
